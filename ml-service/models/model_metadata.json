@@ -1,0 +1,70 @@
+{
+  "model_name": "PricePilot-HistGradientBoostingRegressor",
+  "algorithm": "HistGradientBoostingRegressor",
+  "model_version": "v1.0.0",
+  "training_date": "2026-10-11T10:09:35.790904",
+  "training_rows": 25000,
+  "r2_score": 0.9425,
+  "mae": 4.9075,
+  "rmse": 8.2281,
+  "all_model_evaluations": {
+    "LinearRegression": {
+      "mae": 10.1727,
+      "rmse": 16.6387,
+      "r2_score": 0.7647
+    },
+    "RidgeRegression": {
+      "mae": 10.172,
+      "rmse": 16.6383,
+      "r2_score": 0.7647
+    },
+    "RandomForestRegressor": {
+      "mae": 5.9594,
+      "rmse": 10.4964,
+      "r2_score": 0.9063
+    },
+    "GradientBoostingRegressor": {
+      "mae": 5.2916,
+      "rmse": 8.7678,
+      "r2_score": 0.9347
+    },
+    "HistGradientBoostingRegressor": {
+      "mae": 4.9075,
+      "rmse": 8.2281,
+      "r2_score": 0.9425
+    }
+  },
+  "features": [
+    "price",
+    "cost_price",
+    "competitor_price",
+    "inventory",
+    "discount",
+    "temperature",
+    "rainfall",
+    "humidity",
+    "day_of_week",
+    "month",
+    "previous_day_sales",
+    "previous_week_sales",
+    "moving_average_sales",
+    "price_to_cost_ratio",
+    "price_to_comp_ratio",
+    "price_diff_comp",
+    "stock_to_prev_sales",
+    "category",
+    "festival",
+    "is_weekend",
+    "is_holiday",
+    "promotion"
+  ],
+  "num_products": 25,
+  "categories": [
+    "Beverages",
+    "Groceries",
+    "Electronics",
+    "Household",
+    "Snacks",
+    "Personal Care"
+  ]
+}

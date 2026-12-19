@@ -1,0 +1,32 @@
+[
+  {
+    "id": "user-1797651168080",
+    "name": "Neha Kapoor",
+    "storeName": "Kapoor Mart",
+    "email": "cross1797651165370@example.com",
+    "password_hash": "85d2cc2977d042b28b336b028aca6259:b7ac12c656341f3cc2908c49c387cf4d21585758e9c943e82d71ee6df2881fc38b7d1765051aae2d82d5ac7493c28f2cf641ed91df950077e9065bf88997181e",
+    "city": "India",
+    "role": "merchant_admin",
+    "created_at": "2026-12-19T03:32:48.080Z"
+  },
+  {
+    "id": "user-1797651266961",
+    "name": "Curl Test",
+    "storeName": "Curl Mart",
+    "email": "curl@example.com",
+    "password_hash": "710c7a0354cd9a19cb039233217e5abd:f37c831ad584c7248ec02d690faf773f229f42319e18bc0c1574e5a8e4a8ad46a1c258fb7de86e58682b89951ea75fbb552e72971732efee4154e8e3324b6aeb",
+    "city": "India",
+    "role": "merchant_admin",
+    "created_at": "2026-12-19T03:34:26.961Z"
+  },
+  {
+    "id": "user-1797651345312",
+    "name": "rakshita",
+    "storeName": "CODESHOP",
+    "email": "rakshitamachakanur@gmail.com",
+    "password_hash": "9496170440f1ae1b8844105c8d776511:3adf2295e11d83ed3e6c516a71ed385eb04cd08d5de48cc9cafc6c683630ece386dc9b56e89c2ce36083930d623f140b9695b6d424b313f092718f510b397c17",
+    "city": "India",
+    "role": "merchant_admin",
+    "created_at": "2026-12-19T03:35:45.312Z"
+  }
+]
